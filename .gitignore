@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# Generated outputs
+fpocket_out/
+results/
+figures/
+foldx/
+
+# Raw / bulky data
+raw_data/
+pdb_clean/
+
+# Secrets
+.env
+*.key
